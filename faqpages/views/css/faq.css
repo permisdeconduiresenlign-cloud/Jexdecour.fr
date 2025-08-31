@@ -1,0 +1,18 @@
+.faqpages  {
+  margin-top:2em;
+}
+.faqpages h2 {
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.faqpages ul {
+  padding-left: 0;
+  list-style: none;
+  font-size: .815rem;
+}
+
+.faqpages ul li{
+  margin-bottom: 1em;
+
+}
